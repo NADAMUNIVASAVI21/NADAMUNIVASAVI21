@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=26&duration=3000&pause=1000&color=FFB7C5&center=true&vCenter=true&width=600&lines=CS+Engineering+Student+%F0%9F%8C%B8;ML+%26+Python+Enthusiast+%F0%9F%A4%96;MERN+Stack+Developer+%F0%9F%92%BB;DevOps+Practitioner+%F0%9F%9A%80;MongoDB+Certified+DBA+%F0%9F%8D%83;Learning+Japanese+%F0%9F%87%AF%F0%9F%87%B5" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=600&size=26&duration=3000&pause=1000&color=FFB7C5&center=true&vCenter=true&width=600&lines=CS+Engineering+Student;Full+Stack+Developer+%7C+MERN;DevOps+%7C+Docker+%7C+Kubernetes;Machine+Learning+%7C+Python;MongoDB+Certified+DBA;Learning+Japanese+%F0%9F%87%AF%F0%9F%87%B5" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -164,12 +164,12 @@
 
 <br/><br/>
 
-### 🏆 GitHub Trophies
+### 📈 Contribution Graph
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=NADAMUNIVASAVI21&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=NADAMUNIVASAVI21&theme=flat&no-frame=true&no-bg=true&margin-w=6&row=1" />
-  <img src="https://github-profile-trophy.vercel.app/?username=NADAMUNIVASAVI21&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=NADAMUNIVASAVI21&theme=tokyo-night&hide_border=true&area=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=NADAMUNIVASAVI21&theme=github-compact&hide_border=true&area=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=NADAMUNIVASAVI21&theme=tokyo-night&hide_border=true&area=true" />
 </picture>
 
 </div>
@@ -191,14 +191,6 @@
 </picture>
 
 <br/><br/>
-
-### 🔝 Top Contributed Repos
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-contributor-stats.vercel.app/api?username=NADAMUNIVASAVI21&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-contributor-stats.vercel.app/api?username=NADAMUNIVASAVI21&limit=5&theme=flat&combine_all_yearly_contributions=true" />
-  <img src="https://github-contributor-stats.vercel.app/api?username=NADAMUNIVASAVI21&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" />
-</picture>
 
 <br/><br/>
 
