@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Satisfy&size=26&duration=3000&pause=1000&color=FFB7C5&center=true&vCenter=true&width=600&lines=CS+Engineering+Student+🌸;ML+%26+Python+Enthusiast+🤖;MERN+Stack+Developer+💻;DevOps+Practitioner+🚀;MongoDB+Certified+DBA+🍃;Learning+Japanese+🇯🇵+%E6%97%A5%E6%9C%AC%E8%AA%9E" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=26&duration=3000&pause=1000&color=FFB7C5&center=true&vCenter=true&width=600&lines=CS+Engineering+Student+%F0%9F%8C%B8;ML+%26+Python+Enthusiast+%F0%9F%A4%96;MERN+Stack+Developer+%F0%9F%92%BB;DevOps+Practitioner+%F0%9F%9A%80;MongoDB+Certified+DBA+%F0%9F%8D%83;Learning+Japanese+%F0%9F%87%AF%F0%9F%87%B5" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -23,11 +23,11 @@
 ```yaml
  name     : Vasavi Nadamuni
  location : Andhra Pradesh, India 🇮🇳
- degree   : B.Tech CSE @ KL University (2027)
+ degree   : B.Tech CSE @ KL University (2026)
 
  currently learning:
    🤖 Machine Learning with Python
-   🇯🇵 Japanese Language — JLPT N5 -> N4
+   🇯🇵 Japanese Language — JLPT N3 → N2
 
  certified:
    🍃 MongoDB Database Administrator
@@ -97,7 +97,7 @@
 
 **☁️ Cloud & Deployment**
 
-![AWS](https://img.shields.io/badge/AWS-%23FDE8C5.svg?style=for-the-badge&logo=amazonwebservices&logoColor=8B5E2E)
+![AWS](https://img.shields.io/badge/AWS-%23FDE8C5.svg?style=for-the-badge&logo=amazonaws&logoColor=8B5E2E)
 ![Vercel](https://img.shields.io/badge/Vercel-%23E8E8E8.svg?style=for-the-badge&logo=vercel&logoColor=333)
 ![Netlify](https://img.shields.io/badge/Netlify-%23C5F0E8.svg?style=for-the-badge&logo=netlify&logoColor=2E7B6B)
 ![Render](https://img.shields.io/badge/Render-%23C5F0D5.svg?style=for-the-badge&logo=render&logoColor=2E7B4F)
@@ -110,15 +110,15 @@
 ![Jenkins](https://img.shields.io/badge/Jenkins-%23F5E8C5.svg?style=for-the-badge&logo=jenkins&logoColor=8B6E2E)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%23E0D5F5.svg?style=for-the-badge&logo=githubactions&logoColor=6B4FAB)
 ![Nginx](https://img.shields.io/badge/Nginx-%23C5F0D8.svg?style=for-the-badge&logo=nginx&logoColor=2E7B56)
-![Apache Tomcat](https://img.shields.io/badge/Tomcat-%23FDF3C5.svg?style=for-the-badge&logo=apache-tomcat&logoColor=8B7E2E)
+![Apache Tomcat](https://img.shields.io/badge/Tomcat-%23FDF3C5.svg?style=for-the-badge&logo=apachetomcat&logoColor=8B7E2E)
 ![Apache Maven](https://img.shields.io/badge/Maven-%23F5C5C5.svg?style=for-the-badge&logo=apachemaven&logoColor=8B2E2E)
 
 **🤖 ML / Data**
 
 ![Pandas](https://img.shields.io/badge/Pandas-%23C5D8F5.svg?style=for-the-badge&logo=pandas&logoColor=3D6FAB)
 ![NumPy](https://img.shields.io/badge/NumPy-%23C5CEFF.svg?style=for-the-badge&logo=numpy&logoColor=3D4FAB)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-%23FDE8C5.svg?style=for-the-badge&logo=scikit-learn&logoColor=8B5E2E)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23F5E8F5.svg?style=for-the-badge&logo=matplotlib&logoColor=7B4F8B)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-%23FDE8C5.svg?style=for-the-badge&logo=scikitlearn&logoColor=8B5E2E)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%23F5E8F5.svg?style=for-the-badge&logo=plotly&logoColor=7B4F8B)
 ![Power BI](https://img.shields.io/badge/Power_BI-%23FDF3C5.svg?style=for-the-badge&logo=powerbi&logoColor=8B7E2E)
 
 **🛠️ Tools**
@@ -129,7 +129,6 @@
 ![Notion](https://img.shields.io/badge/Notion-%23E8E8E8.svg?style=for-the-badge&logo=notion&logoColor=333)
 ![Figma](https://img.shields.io/badge/Figma-%23F5C5D5.svg?style=for-the-badge&logo=figma&logoColor=8B2E4E)
 ![Canva](https://img.shields.io/badge/Canva-%23C5F0F0.svg?style=for-the-badge&logo=canva&logoColor=2E7B7B)
-![P5.js](https://img.shields.io/badge/P5.js-%23F9C5D5.svg?style=for-the-badge&logo=p5.js&logoColor=8B2E4E)
 
 </div>
 
@@ -143,18 +142,18 @@
 
 ### 🌸 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=NADAMUNIVASAVI21&theme=rose_pine&hide_border=true&include_all_commits=false&count_private=false&border_radius=15" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NADAMUNIVASAVI21&theme=rose_pine&hide_border=true&include_all_commits=false&count_private=false&layout=compact&border_radius=15" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=NADAMUNIVASAVI21&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NADAMUNIVASAVI21&theme=tokyonight&hide_border=true&layout=compact" height="170"/>
 
 <br/>
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=NADAMUNIVASAVI21&theme=rose_pine&hide_border=true&border_radius=15" />
+<img src="https://streak-stats.demolab.com?user=NADAMUNIVASAVI21&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
 ### 🏆 GitHub Trophies
 
-<img src="https://github-profile-trophy.vercel.app/?username=NADAMUNIVASAVI21&theme=dracula&no-frame=true&no-bg=true&margin-w=6&row=1" />
+<img src="https://github-profile-trophy.vercel.app/?username=NADAMUNIVASAVI21&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
 
 </div>
 
@@ -168,13 +167,13 @@
 
 ### ✍️ Dev Quote of the Day
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
 
 <br/><br/>
 
 ### 🔝 Top Contributed Repos
 
-<img src="https://github-contributor-stats.vercel.app/api?username=NADAMUNIVASAVI21&limit=5&theme=rose_pine&combine_all_yearly_contributions=true" />
+<img src="https://github-contributor-stats.vercel.app/api?username=NADAMUNIVASAVI21&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" />
 
 <br/><br/>
 
