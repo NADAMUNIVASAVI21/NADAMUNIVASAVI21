@@ -23,11 +23,11 @@
 ```yaml
  name     : Vasavi Nadamuni
  location : Andhra Pradesh, India 🇮🇳
- degree   : B.Tech CSE @ KL University (2026)
+ degree   : B.Tech CSE @ KL University (2027)
 
  currently learning:
    🤖 Machine Learning with Python
-   🇯🇵 Japanese Language — JLPT N3 → N2
+   🇯🇵 Japanese Language — JLPT N5 → N4
 
  certified:
    🍃 MongoDB Database Administrator
