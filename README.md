@@ -142,18 +142,35 @@
 
 ### 🌸 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=NADAMUNIVASAVI21&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NADAMUNIVASAVI21&theme=tokyonight&hide_border=true&layout=compact" height="170"/>
+<!-- Dark mode -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=NADAMUNIVASAVI21&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=false&count_private=false" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=NADAMUNIVASAVI21&theme=default&hide_border=true&show_icons=true&include_all_commits=false&count_private=false" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=NADAMUNIVASAVI21&theme=tokyonight&hide_border=true&show_icons=true" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=NADAMUNIVASAVI21&theme=tokyonight&hide_border=true&layout=compact" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=NADAMUNIVASAVI21&theme=default&hide_border=true&layout=compact" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NADAMUNIVASAVI21&theme=tokyonight&hide_border=true&layout=compact" />
+</picture>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=NADAMUNIVASAVI21&theme=tokyonight&hide_border=true" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=NADAMUNIVASAVI21&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=NADAMUNIVASAVI21&theme=default&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=NADAMUNIVASAVI21&theme=tokyonight&hide_border=true" />
+</picture>
 
 <br/><br/>
 
 ### 🏆 GitHub Trophies
 
-<img src="https://github-profile-trophy.vercel.app/?username=NADAMUNIVASAVI21&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=NADAMUNIVASAVI21&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=NADAMUNIVASAVI21&theme=flat&no-frame=true&no-bg=true&margin-w=6&row=1" />
+  <img src="https://github-profile-trophy.vercel.app/?username=NADAMUNIVASAVI21&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
+</picture>
 
 </div>
 
@@ -167,13 +184,21 @@
 
 ### ✍️ Dev Quote of the Day
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+  <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</picture>
 
 <br/><br/>
 
 ### 🔝 Top Contributed Repos
 
-<img src="https://github-contributor-stats.vercel.app/api?username=NADAMUNIVASAVI21&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-contributor-stats.vercel.app/api?username=NADAMUNIVASAVI21&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-contributor-stats.vercel.app/api?username=NADAMUNIVASAVI21&limit=5&theme=flat&combine_all_yearly_contributions=true" />
+  <img src="https://github-contributor-stats.vercel.app/api?username=NADAMUNIVASAVI21&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" />
+</picture>
 
 <br/><br/>
 
@@ -181,7 +206,8 @@
 
 <br/>
 
-[![Visit Count](https://visitcount.itsvg.in/api?id=NADAMUNIVASAVI21&label=Profile%20Views&color=10&icon=6&pretty=true)](https://visitcount.itsvg.in)
+<!-- Profile views counter — using shields.io (always works, no external service needed) -->
+![Profile Views](https://komarev.com/ghpvc/?username=NADAMUNIVASAVI21&label=Profile%20Views&color=ff91a4&style=for-the-badge)
 
 <br/>
 
