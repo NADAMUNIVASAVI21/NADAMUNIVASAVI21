@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=14,20,24&height=200&section=header&text=Vasavi%20Nadamuni&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=✨%20building%20·%20breaking%20·%20learning%20·%20dreaming%20✨&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=14,20,24&height=160&section=header&text=Vasavi%20Nadamuni&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=50&desc=building%20·%20breaking%20·%20learning%20·%20dreaming&descAlignY=70&descSize=15" width="100%" />
 
 <br/>
 
@@ -203,6 +203,6 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=14,20,24&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=14,20,24&height=60&section=footer" width="100%"/>
 
 </div>
